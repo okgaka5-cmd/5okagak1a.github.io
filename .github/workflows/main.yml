@@ -2,17 +2,31 @@
 <html lang="th">
 <head>
   <meta charset="UTF-8">
-  <title>เว็บแรกของฉัน</title>
+  <title>Portfolio ของฉัน</title>
 </head>
 <body>
-  <h1>สวัสดี เราชื่อ spy</h1>
-  <p>นี่คือเว็บที่ผมจะได้สิ่งที่ผมต้องการ</p>
-  <p>ทั้งคืน💀</p>
+  <header>
+    <h1>สวัสดีครับ ผมชื่อ Aom</h1>
+    <p>Frontend Developer | Web Designer</p>
+  </header>
 
-  <!-- ลิงก์ไปยังเว็บไซต์ -->
-  <a href="https://www.instagram.com/yaioxz/">ไปที่ Google</a>
+  <section>
+    <h2>เกี่ยวกับฉัน</h2>
+    <p>ผมชอบทำเว็บไซต์ ออกแบบ UI และเรียนรู้เทคโนโลยีใหม่ ๆ</p>
+  </section>
 
-  <!-- แทรกรูปภาพ -->
-  <br><br>
-  <img src="https://static.beebom.com/wp-content/uploads/2025/08/Evernight-Kit-HSR.jpg" alt="รูปตัวอย่าง">
+  <section>
+    <h2>ผลงาน</h2>
+    <ul>
+      <li>โครงการที่ 1: เว็บไซต์ร้านกาแฟ</li>
+      <li>โครงการที่ 2: แอพจดโน้ตออนไลน์</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>ติดต่อ</h2>
+    <p>Email: example@email.com</p>
+    <p>GitHub: <a href="https://github.com/username">github.com/username</a></p>
+  </section>
+</body>
 </html>
